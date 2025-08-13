@@ -1,0 +1,24 @@
+﻿{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Hitbox Utilities",
+	"Description": "A plugin containing helpful functionality for my hobby projects.",
+	"Category": "Programming",
+	"CreatedBy": "Kazimieras Mikelis",
+	"CreatedByURL": "https://mikelis.net/",
+	"DocsURL": "",
+	"MarketplaceURL": "https://mikelis.net/",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "HitboxUtilities",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
